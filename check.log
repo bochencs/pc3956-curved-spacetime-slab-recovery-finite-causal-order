@@ -1,0 +1,11 @@
+Order checks 27, pair counts 10884 maximum path discrepancy 4.4e-16
+seed 5931 density 450.0 n 6807 rho*h^4 25.0
+Upper bound on probability of any overestimate from the count event 0.002478714
+comparable pairs 604952, positive edges 10723, improved by paths 0
+positive estimates 10723 max overstatement 0.000000000, max deficit 0.906591967
+true time bins width .2, columns are comparable count, positive output count, mean output
+0 107250 0 0.00000000
+1 219233 0 0.00000000
+2 184681 0 0.00000000
+3 83236 2735 0.00521907
+4 10552 7988 0.19204644

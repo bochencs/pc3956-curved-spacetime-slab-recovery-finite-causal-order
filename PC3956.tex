@@ -1,0 +1,31 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,top=0.96in,bottom=0.98in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,microtype,graphicx,xcolor,booktabs,enumitem,fancyhdr,titlesec}
+\usepackage[pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{153443}\definecolor{teal}{HTML}{027365}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Recovering a curved spacetime slab from one finite order}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{teal}PC-3956\quad/\quad Gravitation}
+\fancyhead[R]{\sffamily\small\color{ink}Causal order and spacetime reconstruction}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newcommand{\mainhead}[1]{\section*{#1}}
+\newcommand{\subsec}[1]{\subsection*{#1}}
+\titleformat{\section}{\sffamily\bfseries\Large\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{teal}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\setlist{leftmargin=1.4em,topsep=3pt,itemsep=2pt,parsep=0pt}
+\newcommand{\tightlist}{}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\emergencystretch=2em\raggedbottom
+\clubpenalty=5000\widowpenalty=5000\displaywidowpenalty=5000
+\begin{document}
+{\sffamily\color{ink}\bfseries\fontsize{22}{25}\selectfont Recovering a curved spacetime slab\\from one finite order\par}
+\vspace{5pt}
+{\small\sffamily\color{teal}PC-3956\qquad Causal sets\hfill 20 December 2026\par}
+\vspace{5pt}
+{\small\textbf{Abstract.}\enspace A finite causal order and a known Poisson density determine a directed time array by a cubic-time path algorithm. For smooth four-dimensional synchronous slabs with bounded geometry, the uniform error on sampled proper times is \(O(h)\) with high probability, where \(h=(A\log\rho/\rho)^{1/4}\). This covers near-null pairs, cut loci and both time boundaries. All continua passing the same count and coverage tests agree to \(O(h)\) in squared-interval distortion. We construct a smooth diffeomorphism matching their metrics to \(O(h^{2/3})\) and their curvature tensors to \(O(h^{1/4})\) in uniform norm. We also give a finite smooth-model search on a class of time-dependent torus metrics, a spatial reconstruction for ultrastatic slabs and an identification theorem for the order law at one fixed intensity.\par}
+\input{PROOF.tex}
+\end{document}
