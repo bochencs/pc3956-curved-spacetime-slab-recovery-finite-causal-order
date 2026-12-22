@@ -105,9 +105,9 @@ Path('PC3956.tex').write_text(r'''\documentclass[11pt,letterpaper]{article}
 \begin{document}
 {\sffamily\color{ink}\bfseries\fontsize{22}{25}\selectfont Recovering a curved spacetime slab\\from one finite order\par}
 \vspace{5pt}
-{\small\sffamily\color{teal}PC-3956\qquad Causal sets\hfill 20 December 2026\par}
+{\small\sffamily\color{teal}PC-3956\qquad Causal sets\hfill 22 December 2026\par}
 \vspace{5pt}
-{\small\textbf{Abstract.}\enspace A finite causal order and a known Poisson density determine a directed time array by a cubic-time path algorithm. For smooth four-dimensional synchronous slabs with bounded geometry, the uniform error on sampled proper times is \(O(h)\) with high probability, where \(h=(A\log\rho/\rho)^{1/4}\). This covers near-null pairs, cut loci and both time boundaries. All continua passing the same count and coverage tests agree to \(O(h)\) in squared-interval distortion. We construct a smooth diffeomorphism matching their metrics to \(O(h^{2/3})\) and their curvature tensors to \(O(h^{1/4})\) in uniform norm. We also give a finite smooth-model search on a class of time-dependent torus metrics, a spatial reconstruction for ultrastatic slabs and an identification theorem for the order law at one fixed intensity.\par}
+{\small\textbf{Abstract.}\enspace A finite causal order and a known Poisson density determine a directed time array by a cubic-time path algorithm. For smooth four-dimensional synchronous slabs with bounded geometry, the uniform error on sampled proper times is \(O(h)\) with high probability, where \(h=(A\log\rho/\rho)^{1/4}\). This covers near-null pairs, cut loci and both time boundaries. All continua passing the same count and coverage tests agree to \(O(h)\) in squared-interval distortion. We construct a smooth diffeomorphism matching their metrics to \(O(h^{2/3})\) and their curvature tensors to \(O(h^{1/4})\) in uniform norm. We also give a finite smooth-model search on a class of time-dependent torus metrics, a spatial reconstruction for ultrastatic slabs, a quantitative total variation lower bound at one fixed intensity, and an alternative derivation of Braun's exact identifiability conclusion.\par}
 \input{PROOF.tex}
 \end{document}
 ''')

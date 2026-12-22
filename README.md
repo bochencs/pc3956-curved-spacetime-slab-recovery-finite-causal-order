@@ -1,10 +1,10 @@
 # PC-3956 • Recovering a curved spacetime slab from one finite order
 
-The principal manuscript is [PC3956.pdf](output/pdf/PC3956.pdf) and the editable source is [PROOF.md](PROOF.md). Version 1.1 is dated 20 December 2026. Section 8 uses the corrected scale bound 25a < min(1, inj(S)), leaving a strict time margin for the middle-layer witnesses.
+The principal manuscript is [PC3956.pdf](output/pdf/PC3956.pdf) and the editable source is [PROOF.md](PROOF.md). Version 1.2 is dated 22 December 2026. It incorporates the Section 5 literature attribution to Mathias Braun (`arXiv:2507.01907v1`, Theorem 1.4 and Lemma 2.10), presenting exact one-intensity identifiability as an alternative derivation of Braun's theorem while highlighting the quantitative total variation bound (14) and finite-density slab reconstruction estimates, and retains the Section 8 scale bound 25a < min(1, inj(S)).
 
 ## Claims and inputs
 
-* Sections 1–5 give a cubic order algorithm, explicit error exponents, and identifiability from the law at one known intensity. Bounds for geometry and local volume comparison, the density and a tolerance are inputs. No spacetime coordinates enter the directed time estimator.
+* Sections 1–5 give a cubic order algorithm, explicit finite-density error exponents, the quantitative total variation lower bound (14), and an alternative derivation of Braun's exact identifiability conclusion (`arXiv:2507.01907v1`, Theorem 1.4 and Lemma 2.10) at one known intensity. Bounds for geometry and local volume comparison, the density and a tolerance are inputs. No spacetime coordinates enter the directed time estimator.
 * Sections 6–7 give a confidence criterion and a finite smooth-model search with slack on the time-dependent three-torus class. The search can be prohibitively expensive. Rejection only rules out a survivor of that finite test.
 * Section 8 reconstructs ordinary spatial distances in ultrastatic slabs. Section 9 compares all compatible smooth models on the entire closed slab using matched local coordinates. The theorem uses bounded geometry, a uniform injectivity radius for the initial spatial metric and a global synchronous time. The geometry estimates contain class-dependent constants.
 * Section 10 reports a numerical check. Confidence penalties zero most short intervals for that finite draw. This is a check of the order algorithm and a one-sided estimate. It does not implement the finite continuum search or certify the sharpness of the asymptotic exponents.
